@@ -1,24 +1,3 @@
-- repo: homebrew
-  srcname: dnstwist
-  visiblename: dnstwist
-  version: "20250130"
-  origversion: null
-  status: newest
-  summary: Test domains for typo squatting, phishing and corporate espionage
-- repo: deepin_25
-  subrepo: community
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: 0~20250130
-  origversion: 0~20250130-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - wiene@debian.org
-  categories:
-    - net
 - repo: devuan_4_0
   subrepo: chimaera/main
   srcname: dnstwist
@@ -33,189 +12,163 @@
     - fossdev@posteo.de
   categories:
     - misc
-- repo: alpine_3_17
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist-dictionaries
-  visiblename: dnstwist-dictionaries
-  version: "20221022"
-  origversion: 20221022-r0
-  status: outdated
-  summary: Dictionaries for dnstwist
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist
-  visiblename: dnstwist
-  version: "20221022"
-  origversion: 20221022-r0
-  status: outdated
-  summary: Domain name permutation engine
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist
-  visiblename: dnstwist
-  version: "20230413"
-  origversion: 20230413-r0
-  status: outdated
-  summary: Domain name permutation engine
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist-dictionaries
-  visiblename: dnstwist-dictionaries
-  version: "20230413"
-  origversion: 20230413-r0
-  status: outdated
-  summary: Dictionaries for dnstwist
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist-pyc
-  visiblename: dnstwist-pyc
-  version: "20230413"
-  origversion: 20230413-r0
-  status: outdated
-  summary: Precompiled Python bytecode for dnstwist
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist
-  visiblename: dnstwist
-  version: "20230918"
-  origversion: 20230918-r0
-  status: outdated
-  summary: Domain name permutation engine
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist-dictionaries
-  visiblename: dnstwist-dictionaries
-  version: "20230918"
-  origversion: 20230918-r0
-  status: outdated
-  summary: Dictionaries for dnstwist
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist-pyc
-  visiblename: dnstwist-pyc
-  version: "20230918"
-  origversion: 20230918-r0
-  status: outdated
-  summary: Precompiled Python bytecode for dnstwist
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist
-  visiblename: dnstwist
-  version: "20240116"
-  origversion: 20240116-r2
-  status: outdated
-  summary: Domain name permutation engine
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist-dictionaries
-  visiblename: dnstwist-dictionaries
-  version: "20240116"
-  origversion: 20240116-r2
-  status: outdated
-  summary: Dictionaries for dnstwist
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist-pyc
-  visiblename: dnstwist-pyc
-  version: "20240116"
-  origversion: 20240116-r2
-  status: outdated
-  summary: Precompiled Python bytecode for dnstwist
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist
-  visiblename: dnstwist
-  version: "20240812"
-  origversion: 20240812-r0
-  status: outdated
-  summary: Domain name permutation engine
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: dnstwist
-  binname: dnstwist-dictionaries
-  visiblename: dnstwist-dictionaries
-  version: "20240812"
-  origversion: 20240812-r0
-  status: outdated
-  summary: Dictionaries for dnstwist
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: dnstwist
   binnames:
     - dnstwist
   visiblename: dnstwist
-  version: 0~20250130
-  origversion: 0~20250130-1
+  version: 0~20221213
+  origversion: 0~20221213-1
   status: outdated
   maintainers:
     - team+pkg-security@tracker.debian.org
-    - wiene@debian.org
+    - fossdev@posteo.de
   categories:
     - misc
+- repo: alpine_3_18
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist
+  visiblename: dnstwist
+  version: "20230413"
+  origversion: 20230413-r0
+  status: outdated
+  summary: Domain name permutation engine
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist-dictionaries
+  visiblename: dnstwist-dictionaries
+  version: "20230413"
+  origversion: 20230413-r0
+  status: outdated
+  summary: Dictionaries for dnstwist
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist-pyc
+  visiblename: dnstwist-pyc
+  version: "20230413"
+  origversion: 20230413-r0
+  status: outdated
+  summary: Precompiled Python bytecode for dnstwist
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist
+  visiblename: dnstwist
+  version: "20230918"
+  origversion: 20230918-r0
+  status: outdated
+  summary: Domain name permutation engine
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist-dictionaries
+  visiblename: dnstwist-dictionaries
+  version: "20230918"
+  origversion: 20230918-r0
+  status: outdated
+  summary: Dictionaries for dnstwist
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist-pyc
+  visiblename: dnstwist-pyc
+  version: "20230918"
+  origversion: 20230918-r0
+  status: outdated
+  summary: Precompiled Python bytecode for dnstwist
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist
+  visiblename: dnstwist
+  version: "20240116"
+  origversion: 20240116-r2
+  status: outdated
+  summary: Domain name permutation engine
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist-dictionaries
+  visiblename: dnstwist-dictionaries
+  version: "20240116"
+  origversion: 20240116-r2
+  status: outdated
+  summary: Dictionaries for dnstwist
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist-pyc
+  visiblename: dnstwist-pyc
+  version: "20240116"
+  origversion: 20240116-r2
+  status: outdated
+  summary: Precompiled Python bytecode for dnstwist
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist
+  visiblename: dnstwist
+  version: "20240812"
+  origversion: 20240812-r0
+  status: outdated
+  summary: Domain name permutation engine
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: dnstwist
+  binname: dnstwist-dictionaries
+  visiblename: dnstwist-dictionaries
+  version: "20240812"
+  origversion: 20240812-r0
+  status: outdated
+  summary: Dictionaries for dnstwist
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_21
   subrepo: community
   srcname: dnstwist
@@ -459,6 +412,20 @@
     - fossdev@posteo.de
   categories:
     - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: dnstwist
+  binnames:
+    - dnstwist
+  visiblename: dnstwist
+  version: 0~20250130
+  origversion: 0~20250130-1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - wiene@debian.org
+  categories:
+    - misc
 - repo: debian_12
   subrepo: bookworm/main
   srcname: dnstwist
@@ -515,29 +482,43 @@
     - wiene@debian.org
   categories:
     - misc
-- repo: fedora_39
+- repo: deepin_25
+  subrepo: community
+  srcname: dnstwist
+  binnames:
+    - dnstwist
+  visiblename: dnstwist
+  version: 0~20250130
+  origversion: 0~20250130-1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - wiene@debian.org
+  categories:
+    - net
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: dnstwist
+  binnames:
+    - dnstwist
+  visiblename: dnstwist
+  version: 0~20250130
+  origversion: 0~20250130-1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - wiene@debian.org
+  categories:
+    - misc
+- repo: fedora_40
   subrepo: release
   srcname: dnstwist
   binnames:
     - dnstwist
   visiblename: dnstwist
-  version: "20230918"
-  origversion: 20230918-1.fc39
+  version: "20240116"
+  origversion: 20240116-1.fc40
   status: legacy
-  summary: Domain name permutation engine
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: "20240812"
-  origversion: 20240812-1.fc39
-  status: outdated
   summary: Domain name permutation engine
   licenses:
     - Apache-2.0
@@ -552,20 +533,6 @@
   version: "20250130"
   origversion: 20250130-1.fc40
   status: newest
-  summary: Domain name permutation engine
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: "20240116"
-  origversion: 20240116-1.fc40
-  status: legacy
   summary: Domain name permutation engine
   licenses:
     - Apache-2.0
@@ -669,6 +636,13 @@
     - Apache-2.0
   categories:
     - Unspecified
+- repo: homebrew
+  srcname: dnstwist
+  visiblename: dnstwist
+  version: "20250130"
+  origversion: null
+  status: newest
+  summary: Test domains for typo squatting, phishing and corporate espionage
 - repo: kali_rolling
   subrepo: main
   srcname: dnstwist
@@ -819,34 +793,6 @@
     - wiene@debian.org
   categories:
     - net
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: 0~20221213
-  origversion: 0~20221213-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - fossdev@posteo.de
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: 0~20250130
-  origversion: 0~20250130-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - wiene@debian.org
-  categories:
-    - misc
 - repo: raspbian_testing
   subrepo: main
   srcname: dnstwist
