@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,802 · **Forks**: 854 · **Open issues**: 128 · **Contributors**: 38
+- **Stars**: 5,803 · **Forks**: 855 · **Open issues**: 128 · **Contributors**: 38
 
 ## Totals (cumulative)
 
@@ -57,16 +57,16 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 3 | 0 | 1 | 0 |
-| 360d | 2025-12-07 | 0 | 0 | 3 | 0 | 3 | 0 |
-| last720d | 2024-12-12 | 1 | 0 | 5 | 0 | 4 | 5 |
+| 30d | 2026-11-03 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-04 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-04 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-06-06 | 0 | 0 | 3 | 0 | 1 | 0 |
+| 360d | 2025-12-08 | 0 | 0 | 3 | 0 | 3 | 0 |
+| last720d | 2024-12-13 | 1 | 0 | 5 | 0 | 4 | 5 |
 
 ## Distribution status
 
-Reported by **70** distros on [repology.org](https://repology.org/project/dnstwist). **26** are ✅ on the latest upstream release, **41** are ⚠️ on an older version.
+Reported by **71** distros on [repology.org](https://repology.org/project/dnstwist). **27** are ✅ on the latest upstream release, **41** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -89,4 +89,4 @@ Install metadata for dnstwist lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:23:14Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:59:12Z._
