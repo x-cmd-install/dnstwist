@@ -375,17 +375,6 @@
     - fordprefect@aur
   licenses:
     - Apache
-- repo: nix_stable_24_11
-  srcname: dnstwist
-  visiblename: dnstwist
-  version: "20240812"
-  origversion: null
-  status: outdated
-  summary: Domain name permutation engine for detecting homograph phishing attacks
-  maintainers:
-    - mail@fabian-affolter.ch
-  licenses:
-    - GPL-3.0-only
 - repo: aur
   srcname: dnstwist-git
   binname: dnstwist-git
@@ -547,20 +536,6 @@
   categories:
     - misc
 - repo: fedora_40
-  subrepo: updates
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: "20250130"
-  origversion: 20250130-1.fc40
-  status: newest
-  summary: Domain name permutation engine
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: release
   srcname: dnstwist
   binnames:
@@ -574,15 +549,15 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: fedora_41
-  subrepo: release
+- repo: fedora_40
+  subrepo: updates
   srcname: dnstwist
   binnames:
     - dnstwist
   visiblename: dnstwist
-  version: "20240812"
-  origversion: 20240812-1.fc41
-  status: legacy
+  version: "20250130"
+  origversion: 20250130-1.fc40
+  status: newest
   summary: Domain name permutation engine
   licenses:
     - Apache-2.0
@@ -597,6 +572,20 @@
   version: "20250130"
   origversion: 20250130-1.fc41
   status: newest
+  summary: Domain name permutation engine
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: dnstwist
+  binnames:
+    - dnstwist
+  visiblename: dnstwist
+  version: "20240812"
+  origversion: 20240812-1.fc41
+  status: legacy
   summary: Domain name permutation engine
   licenses:
     - Apache-2.0
@@ -683,6 +672,17 @@
   srcname: dnstwist
   visiblename: dnstwist
   version: "20240116"
+  origversion: null
+  status: outdated
+  summary: Domain name permutation engine for detecting homograph phishing attacks
+  maintainers:
+    - mail@fabian-affolter.ch
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_24_11
+  srcname: dnstwist
+  visiblename: dnstwist
+  version: "20240812"
   origversion: null
   status: outdated
   summary: Domain name permutation engine for detecting homograph phishing attacks
@@ -968,3 +968,27 @@
     - wiene@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: dnstwist
+  binname: dnstwist
+  visiblename: dnstwist
+  version: "20250130"
+  origversion: 20250130-1
+  status: newest
+  summary: simple tool to look for registered domains similar to your own, only distinguished by typos. useful for detection of fraud and fishing attacs
+  maintainers:
+    - fordprefect@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: dnstwist-git
+  binname: dnstwist-git
+  visiblename: dnstwist-git
+  version: r411.74edcea
+  origversion: r411.74edcea-1
+  status: rolling
+  summary: simple tool to look for registered domains similar to your own, only distinguished by typos. useful for detection of fraud and fishing attacs
+  maintainers:
+    - fordprefect@aur
+  licenses:
+    - unknown
