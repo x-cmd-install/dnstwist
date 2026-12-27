@@ -1,4 +1,46 @@
-- repo: kali_rolling
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: dnstwist
+  binnames:
+    - dnstwist
+  visiblename: dnstwist
+  version: 0~20201228
+  origversion: 0~20201228-1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - fossdev@posteo.de
+  categories:
+    - net
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: dnstwist
+  binnames:
+    - dnstwist
+  visiblename: dnstwist
+  version: 0~20250130
+  origversion: 0~20250130-1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - wiene@debian.org
+  categories:
+    - net
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: dnstwist
+  binnames:
+    - dnstwist
+  visiblename: dnstwist
+  version: 0~20221213
+  origversion: 0~20221213-1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - fossdev@posteo.de
+  categories:
+    - misc
+- repo: raspbian_stable
   subrepo: main
   srcname: dnstwist
   binnames:
@@ -142,6 +184,20 @@
     - kdaudt@alpinelinux.org
   licenses:
     - Apache-2.0
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: dnstwist
+  binnames:
+    - dnstwist
+  visiblename: dnstwist
+  version: 0~20201228
+  origversion: 0~20201228-1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - fossdev@posteo.de
+  categories:
+    - misc
 - repo: alpine_3_21
   subrepo: community
   srcname: dnstwist
@@ -423,20 +479,6 @@
   summary: Domain name permutation engine for detecting typo squatting, phishing and corporate espionage.
   licenses:
     - custom:unknown
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: 0~20201228
-  origversion: 0~20201228-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - fossdev@posteo.de
-  categories:
-    - misc
 - repo: debian_12
   subrepo: bookworm/main
   srcname: dnstwist
@@ -668,6 +710,20 @@
   origversion: null
   status: newest
   summary: Test domains for typo squatting, phishing and corporate espionage
+- repo: kali_rolling
+  subrepo: main
+  srcname: dnstwist
+  binnames:
+    - dnstwist
+  visiblename: dnstwist
+  version: 0~20250130
+  origversion: 0~20250130-1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - wiene@debian.org
+  categories:
+    - misc
 - repo: nix_stable_24_05
   srcname: dnstwist
   visiblename: dnstwist
@@ -760,20 +816,6 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: 0~20250130
-  origversion: 0~20250130-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - wiene@debian.org
-  categories:
-    - misc
-- repo: parrot
   subrepo: parrot/main
   srcname: dnstwist
   binnames:
@@ -787,50 +829,8 @@
     - wiene@debian.org
   categories:
     - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: 0~20201228
-  origversion: 0~20201228-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - fossdev@posteo.de
-  categories:
-    - net
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: 0~20250130
-  origversion: 0~20250130-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - wiene@debian.org
-  categories:
-    - net
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: dnstwist
-  binnames:
-    - dnstwist
-  visiblename: dnstwist
-  version: 0~20221213
-  origversion: 0~20221213-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - fossdev@posteo.de
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: dnstwist
   binnames:
     - dnstwist
