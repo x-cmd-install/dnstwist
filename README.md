@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,820 · **Forks**: 853 · **Open issues**: 129 · **Contributors**: 38
+- **Stars**: 5,821 · **Forks**: 853 · **Open issues**: 129 · **Contributors**: 38
 
 ## Totals (cumulative)
 
@@ -57,12 +57,28 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-27 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last180d | 2026-06-29 | 0 | 0 | 3 | 0 | 2 | 0 |
-| 360d | 2025-12-31 | 0 | 0 | 3 | 0 | 4 | 0 |
-| last720d | 2025-01-05 | 1 | 0 | 5 | 0 | 5 | 5 |
+| 30d | 2026-11-27 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-28 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last180d | 2026-06-30 | 0 | 0 | 3 | 0 | 2 | 0 |
+| 360d | 2026-01-01 | 0 | 0 | 3 | 0 | 4 | 0 |
+| last720d | 2025-01-06 | 1 | 0 | 5 | 0 | 5 | 5 |
+
+## Distribution status
+
+Reported by **76** distros on [repology.org](https://repology.org/project/dnstwist). **31** are ✅ on the latest upstream release, **41** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0~20250130` | ⚠️ outdated |
+| Debian 14 | `0~20250130` | ⚠️ outdated |
+| Debian 13 | `0~20250130` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0~20250130` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0~20240116` | ⚠️ outdated |
+| Homebrew | `20250130` | ✅ latest |
+| Fedora rawhide | `20250130` | ✅ latest |
+| Nix unstable | `20250130` | ✅ latest |
+| Alpine edge | `20250130` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +89,4 @@ Install metadata for dnstwist lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T04:48:36Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T04:36:14Z._
